@@ -53,11 +53,14 @@
 
 ## 5. Contribuições individuais
 
+## 5. Contribuições individuais
+
 | Membro | O que fez |
 |---|---|
-| Karen | |
-| Lucas | |
-| Luna | |
-| Samuel | |
+| Karen | Revisão dos notebooks anteriores e elaboração do relatório. |
+| Lucas | Revisão dos notebooks anteriores e reestruturação do notebook de modelagem. |
+| Luna | Elaboração dos slides da apresentação. |
+| Samuel | Elaboração dos rascunhos dos notebooks de EDA e de modelagem. |
 
+**Narração do vídeo:**
 Narração do vídeo:
