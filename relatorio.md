@@ -28,12 +28,12 @@
 | 3 | 0:20–0:40 | Gancho | Toy Story custou US$ 30 mi e tem nota 8,3; Avatar: O Caminho da Água custou US$ 460 mi e tem nota 7,5. Mais dinheiro faz um filme melhor? | Sem gráfico (dois pôsteres com orçamento e nota) | — |
 | 4 | 0:40–1:00 | Contexto | Apresenta a Carla, sócia de uma produtora em Manaus, que decide quanto investir no primeiro longa. | Sem gráfico (cartão da persona) | — |
 | 5 | 1:00–1:15 | Contexto | A dúvida da Carla: prever faturamento e nota, e saber em qual das duas o orçamento ajuda mais. | Sem gráfico (perguntas) | — |
-| 6 | 1:15–1:40 | Contexto | Cerca de mil filmes de maior faturamento, de 1939 a 2026, todos acima de US$ 200 mi; metade fatura até US$ 351 mi. | Histograma do faturamento: "72% dos sucessos faturaram menos de US$ 500 mi; só 7% passam de US$ 1 bi". | figures/[arquivo], 01_eda.ipynb, célula N |
-| 7 | 1:40–2:10 | Contexto | Filmes baratos (até US$ 50 mi) têm mediana de US$ 274 mi; caros (acima de US$ 150 mi), US$ 654 mi: 2,4 vezes mais. | Histogramas do faturamento, baratos × caros, em % do grupo. | figures/[arquivo], 01_eda.ipynb, célula N |
-| 8 | 2:10–2:45 | Tensão | Bem avaliado é nota IMDb 6,8 ou mais: 68% dos baratos e 54% dos caros. Orçamento maior acompanha bilheteria, não avaliação. | Histogramas da nota IMDb, baratos × caros: "Mas gastar mais não compra aplauso: os filmes baratos têm notas mais altas". | figures/[arquivo], 01_eda.ipynb, célula N |
-| 9 | 2:45–3:10 | Resolução | Dois modelos, programas que aprendem com exemplos: um estima o faturamento, o outro prevê se o filme será bem avaliado. Treino com cerca de 780 filmes, teste com quase 200. | Sem gráfico (cartões "Faturamento" e "Aclamação"). | — |
-| 10 | 3:10–3:40 | Resolução | Orçamento pesa 67% no faturamento e 6% na nota; duração e gênero acompanham a nota. É associação, não receita. | Barras de importância das variáveis nos dois modelos: "Orçamento pesa muito na bilheteria e quase nada na nota". | figures/[arquivo], 02_modelagem.ipynb, célula N |
-| 11 | 3:40–4:05 | Resolução | Faturamento: erro típico de cerca de 37% (uns US$ 94 mi), contra US$ 131 mi só com a média. Aclamação: acerta 7 em 10, contra 5 no acaso. | Dispersão do faturamento previsto × real: "O modelo acerta a tendência, mas erra bastante filme a filme". | figures/[arquivo], 02_modelagem.ipynb, célula N |
+| 6 | 1:15–1:40 | Contexto | Cerca de mil filmes de maior faturamento, de 1939 a 2026, todos acima de US$ 200 mi; metade fatura até US$ 351 mi. | Histograma do faturamento: "72% dos sucessos faturaram menos de US$ 500 mi; só 7% passam de US$ 1 bi". | `figures/h1_distribuicao_faturamento.png` (`02_modelagem.ipynb`, seção 11, célula 39) |
+| 7 | 1:40–2:10 | Contexto | Filmes baratos (até US$ 50 mi) têm mediana de US$ 274 mi; caros (acima de US$ 150 mi), US$ 654 mi: 2,4 vezes mais. | Histogramas do faturamento, baratos × caros, em % do grupo. | `figures/v1_orcamento_faturamento.png` (`02_modelagem.ipynb`, seção 11, célula 41) |
+| 8 | 2:10–2:45 | Tensão | Bem avaliado é nota IMDb 6,8 ou mais: 68% dos baratos e 54% dos caros. Orçamento maior acompanha bilheteria, não avaliação. | Histogramas da nota IMDb, baratos × caros: "Mas gastar mais não compra aplauso: os filmes baratos têm notas mais altas". | `figures/v2_orcamento_aclamacao.png` (`02_modelagem.ipynb`, seção 11, célula 41) |
+| 9 | 2:45–3:10 | Resolução | Dois modelos, programas que aprendem com exemplos: um estima o faturamento, o outro prevê se o filme será bem avaliado. Treino com cerca de 780 filmes, teste com quase 200. | Sem gráfico (cartões "Faturamento" e "Aclamação"). | `02_modelagem.ipynb`, seções 1, 2 e 6 |
+| 10 | 3:10–3:40 | Resolução | Orçamento pesa 67% no faturamento e 6% na nota; duração e gênero acompanham a nota. É associação, não receita. | Barras de importância das variáveis nos dois modelos: "Orçamento pesa muito na bilheteria e quase nada na nota". | `figures/v3_peso_orcamento.png` (`02_modelagem.ipynb`, seção 11, célula 43) |
+| 11 | 3:40–4:05 | Resolução | Faturamento: erro típico de cerca de 37% (uns US$ 94 mi), contra US$ 131 mi só com a média. Aclamação: acerta 7 em 10, contra 5 no acaso. | Dispersão do faturamento previsto × real: "O modelo acerta a tendência, mas erra bastante filme a filme". | `figures/v4_previsto_real.png` (`02_modelagem.ipynb`, seção 11, célula 45) |
 | 12 | 4:05–4:25 | Resolução | Big Idea: dinheiro acompanha bilheteria, não aplauso. Faturamento e aclamação são problemas distintos. | Sem gráfico (E / MAS / PORTANTO). | — |
 | 13 | 4:25–4:40 | Desfecho | Para a Carla: usar o orçamento para estimar a bilheteria, não para garantir aplauso. Cautela: conhecer os limites dos dados. | Sem gráfico (recomendação). | — |
 | 14 | 4:40–5:05 | Desfecho | Limitações: só grandes sucessos, sem correção da inflação, associação e não causa, sem franquia, elenco ou diretor. | Sem gráfico (lista de limitações). | — |
@@ -58,9 +58,9 @@
 
 | Membro | O que fez |
 |---|---|
-| Karen | Revisão dos notebooks anteriores e elaboração do relatório. |
-| Lucas | Revisão dos notebooks anteriores e reestruturação do notebook de modelagem. |
-| Luna | Elaboração dos slides da apresentação. |
-| Samuel | Elaboração dos rascunhos dos notebooks de EDA e de modelagem. |
+| Karen | Participou da construção do notebook de EDA (`01_eda.ipynb`), revisão dos notebooks anteriores, apoio na elaboração dos slides e redação do relatório. |
+| Lucas | Participou da construção do notebook de EDA (`01_eda.ipynb`) e dos ajustes nos gráficos da EDA, revisão dos notebooks anteriores e reestruturação do notebook de modelagem (`02_modelagem.ipynb`). |
+| Luna | Participou da construção do notebook de EDA (`01_eda.ipynb`), elaboração dos slides da apresentação e gravação/narração do vídeo. |
+| Samuel | Participou da construção do notebook de EDA (`01_eda.ipynb`), elaboração dos rascunhos dos notebooks de EDA e de modelagem e apoio na elaboração do roteiro do vídeo. |
 
-**Narração do vídeo:**
+**Narração do vídeo:** Luna Veiga Horta Braga.
