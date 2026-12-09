@@ -1,4 +1,4 @@
-# Storytelling com dados — Grupo XX  *(rascunho do checkpoint 2)*
+# Storytelling com dados — Grupo 
 
 ## 1. Identificação
 - Membros: Karen Juliana Báez González (22551695), Lucas Eduardo Siqueira dos Santos (22251137), Luna Veiga Horta Braga (22551154), Samuel Davi Silva de Lima Chagas (22352935)
@@ -7,40 +7,57 @@
 - Link do vídeo (não listado): *a definir*
 
 ## 2. Pergunta, persona e Big Idea
-- Pergunta norteadora: com o que se sabe antes da estreia (orçamento, duração, gênero, idioma e data), dá para prever quanto um filme fatura e se ele vai ser bem avaliado? O orçamento ajuda mais em qual das duas?
-- Persona: Carla, 38 anos, dona de uma pequena produtora audiovisual em Manaus, decidindo quanto investir no primeiro longa. Entende de cinema e orçamento, não de programação.
-- Big Idea (uma frase): dinheiro compra bilheteria, não aplauso. Entre os grandes sucessos, o orçamento é a principal pista para o faturamento e quase nenhuma para a nota.
-- ABT:
-    - E os estúdios apostam orçamentos cada vez maiores, esperando bilheteria e aplauso,
-    - MAS entre os ~1.000 filmes de maior faturamento, os mais baratos são os mais bem avaliados (68% contra 45–54%),
-    - PORTANTO faturamento e aclamação são dois problemas diferentes, e o orçamento só resolve o primeiro.
 
-## 3. Storyboard
+- Pergunta norteadora: com as informações disponíveis antes da estreia, é possível prever quanto um filme vai faturar e se ele será bem avaliado? E em qual dessas previsões o orçamento ajuda mais?
+- Persona: Carla, 38 anos, sócia de uma produtora audiovisual em Manaus, que precisa decidir quanto investir em seu primeiro longa-metragem. Conhece direção e gestão de orçamento, mas não análise de dados.
+- Big Idea (uma frase): dinheiro compra bilheteria, não aplauso: entre os grandes sucessos, o orçamento ajuda a prever o faturamento, mas quase nada a nota do público.
+- ABT:
+  - E: os estúdios investem orçamentos cada vez maiores, esperando bilheteria e boa avaliação,
+  - MAS: entre os maiores sucessos, os filmes baratos são os mais bem avaliados (68% contra 54% dos caros),
+  - PORTANTO: faturamento e avaliação são problemas distintos, e o orçamento só ajuda a prever o primeiro.
+
+
+# 3. Storyboard
+
 | # | Tempo | Ato | O que é dito (resumo) | Gráfico | Origem |
 |---|---|---|---|---|---|
-| 1 | 0:00–0:30 | Gancho | Avatar: O Caminho da Água × Toy Story: custo e nota | — (slide 1) | data/processed/base_modelagem.csv |
-| 2 | 0:30–0:50 | Contexto | A Carla e a pergunta | — (slide 2) | — |
-| 3 | 0:50–1:20 | Contexto | O recorte: ~1.000 sucessos, 72% abaixo de US$ 500 mi | figures/h1_distribuicao_faturamento.png (slide 5) | 02_modelagem.ipynb, seção 11 |
-| 4 | 1:20–2:00 | Contexto | Os mais caros faturam 2,4× mais | figures/v1_orcamento_faturamento.png (slide 6) | 02_modelagem.ipynb, seção 11 |
-| 5 | 2:00–2:45 | Tensão | 68% dos baratos são bem avaliados, contra 54% dos mais caros | figures/v2_orcamento_aclamacao.png (slide 7) | 02_modelagem.ipynb, seção 11 |
-| 6 | 2:45–3:05 | Resolução | Dois modelos com dados de antes da estreia | — (slide 8) | 02_modelagem.ipynb, seções 1 e 6 |
-| 7 | 3:05–3:35 | Resolução | O orçamento pesa 67% no faturamento e 6% na nota | figures/v3_peso_orcamento.png (slide 9) | 02_modelagem.ipynb, seção 11 |
-| 8 | 3:35–4:10 | Resolução | Erro de 37% (US$ 94 mi contra 131 mi); acerta 7 em 10 | figures/v4_previsto_real.png ou figures/h2_erro_faturamento.png (slide 10) | 02_modelagem.ipynb, seção 11 |
-| 9 | 4:10–4:25 | Resolução | Big Idea e ABT | — (slide 3) | 01_eda.ipynb, seção 1 |
-| 10 | 4:25–4:55 | Desfecho | Recomendação e duas limitações | — (slide 11) | 02_modelagem.ipynb, seção 10 |
-| 11 | 4:55–5:05 | Encerramento | Créditos do grupo | — (slide 12) | — |
+| 1 | 0:00–0:08 | Gancho | O grupo se apresenta e anuncia o tema: orçamento, bilheteria e avaliação de filmes. | Sem gráfico (capa) | — |
+| 2 | 0:08–0:20 | Gancho | A ideia surgiu numa conversa do grupo que chegou ao Letterboxd, onde cada um comparou os filmes que já viu. | Sem gráfico (ilustração do grupo e logo do Letterboxd) | — |
+| 3 | 0:20–0:40 | Gancho | Toy Story custou US$ 30 mi e tem nota 8,3; Avatar: O Caminho da Água custou US$ 460 mi e tem nota 7,5. Mais dinheiro faz um filme melhor? | Sem gráfico (dois pôsteres com orçamento e nota) | — |
+| 4 | 0:40–1:00 | Contexto | Apresenta a Carla, sócia de uma produtora em Manaus, que decide quanto investir no primeiro longa. | Sem gráfico (cartão da persona) | — |
+| 5 | 1:00–1:15 | Contexto | A dúvida da Carla: prever faturamento e nota, e saber em qual das duas o orçamento ajuda mais. | Sem gráfico (perguntas) | — |
+| 6 | 1:15–1:40 | Contexto | Cerca de mil filmes de maior faturamento, de 1939 a 2026, todos acima de US$ 200 mi; metade fatura até US$ 351 mi. | Histograma do faturamento: "72% dos sucessos faturaram menos de US$ 500 mi; só 7% passam de US$ 1 bi". | figures/[arquivo], 01_eda.ipynb, célula N |
+| 7 | 1:40–2:10 | Contexto | Filmes baratos (até US$ 50 mi) têm mediana de US$ 274 mi; caros (acima de US$ 150 mi), US$ 654 mi: 2,4 vezes mais. | Histogramas do faturamento, baratos × caros, em % do grupo. | figures/[arquivo], 01_eda.ipynb, célula N |
+| 8 | 2:10–2:45 | Tensão | Bem avaliado é nota IMDb 6,8 ou mais: 68% dos baratos e 54% dos caros. Orçamento maior acompanha bilheteria, não avaliação. | Histogramas da nota IMDb, baratos × caros: "Mas gastar mais não compra aplauso: os filmes baratos têm notas mais altas". | figures/[arquivo], 01_eda.ipynb, célula N |
+| 9 | 2:45–3:10 | Resolução | Dois modelos, programas que aprendem com exemplos: um estima o faturamento, o outro prevê se o filme será bem avaliado. Treino com cerca de 780 filmes, teste com quase 200. | Sem gráfico (cartões "Faturamento" e "Aclamação"). | — |
+| 10 | 3:10–3:40 | Resolução | Orçamento pesa 67% no faturamento e 6% na nota; duração e gênero acompanham a nota. É associação, não receita. | Barras de importância das variáveis nos dois modelos: "Orçamento pesa muito na bilheteria e quase nada na nota". | figures/[arquivo], 02_modelagem.ipynb, célula N |
+| 11 | 3:40–4:05 | Resolução | Faturamento: erro típico de cerca de 37% (uns US$ 94 mi), contra US$ 131 mi só com a média. Aclamação: acerta 7 em 10, contra 5 no acaso. | Dispersão do faturamento previsto × real: "O modelo acerta a tendência, mas erra bastante filme a filme". | figures/[arquivo], 02_modelagem.ipynb, célula N |
+| 12 | 4:05–4:25 | Resolução | Big Idea: dinheiro acompanha bilheteria, não aplauso. Faturamento e aclamação são problemas distintos. | Sem gráfico (E / MAS / PORTANTO). | — |
+| 13 | 4:25–4:40 | Desfecho | Para a Carla: usar o orçamento para estimar a bilheteria, não para garantir aplauso. Cautela: conhecer os limites dos dados. | Sem gráfico (recomendação). | — |
+| 14 | 4:40–5:05 | Desfecho | Limitações: só grandes sucessos, sem correção da inflação, associação e não causa, sem franquia, elenco ou diretor. | Sem gráfico (lista de limitações). | — |
+
 
 ## 4. Resultado e limitações
-- Modelo que foi para o vídeo e por quê: os dois Random Forests (faturamento e aclamação). São os melhores nas duas perguntas e, lado a lado, mostram que o orçamento pesa num caso e não no outro.
-- Resultado em linguagem leiga: o modelo de faturamento erra em média uns 37% (US$ 94 mi no erro mediano, contra US$ 131 mi sem modelo; R² 0,33). O de aclamação acerta 69% dos filmes (AUC 0,73), contra 54% do chute.
-- Limitações: a base só tem filmes que faturaram mais de US$ 200 mi (viés de sobrevivência); importância é associação, não causa; valores do TMDB sem correção pela inflação e com erros pontuais.
+
+- Modelo que foi para o vídeo e por quê: os dois modelos supervisionados foram para o vídeo, um de regressão (faturamento) e um de classificação (nota IMDb ≥ 6,8, a mediana da base). Juntos mostram o contraste da história: o orçamento pesa muito em um e quase nada no outro. Ambos usam só informações conhecidas antes da estreia: orçamento, duração, gênero, idioma e data de lançamento. 
+- Resultado em linguagem leiga (mesmos números do notebook):
+  - Faturamento: o modelo erra, em média, cerca de 37% para mais ou para menos, o que equivale a uns US$ 94 milhões num filme típico. Usando só a média, o erro seria de US$ 131 milhões. O orçamento responde por 67% do peso da previsão.
+  - Avaliação: o modelo acerta 7 em cada 10 filmes, contra 5 de uma escolha aleatória. O orçamento responde por apenas 6% do peso; duração e gênero acompanham mais a nota (dramas e filmes longos tendem a notas maiores, terror a menores).
+  - Na EDA: 68% dos filmes baratos e 54% dos caros são bem avaliados; o faturamento típico dos caros é 2,4 vezes o dos baratos.
+- Limitações:
+  - A base reúne apenas grandes sucessos (acima de US$ 200 mi): não mostra filmes caros que fracassaram nem filmes do porte do da Carla.
+  - Os valores não foram corrigidos pela inflação, e os filmes antigos da base são os clássicos que se mantiveram relevantes.
+  - Os modelos mostram associação, não causa: aumentar a duração ou reduzir o orçamento não melhora a nota.
+  - O modelo de faturamento subestima filmes acima de US$ 1 bilhão.
+  - Os modelos não consideram franquia, elenco ou diretor.
 
 ## 5. Contribuições individuais
+
 | Membro | O que fez |
 |---|---|
-| Karen | *a preencher* |
-| Lucas | *a preencher* |
-| Luna | *a preencher* |
-| Samuel | *a preencher* |
+| Karen | |
+| Lucas | |
+| Luna | |
+| Samuel | |
 
-Narração do vídeo: *a definir*
+Narração do vídeo:
