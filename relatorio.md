@@ -64,4 +64,3 @@
 | Samuel | Elaboração dos rascunhos dos notebooks de EDA e de modelagem. |
 
 **Narração do vídeo:**
-Narração do vídeo:
