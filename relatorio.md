@@ -1,10 +1,12 @@
 # Storytelling com dados — Grupo 
 
+
 ## 1. Identificação
 - Membros: Karen Juliana Báez González (22551695), Lucas Eduardo Siqueira dos Santos (22251137), Luna Veiga Horta Braga (22551154), Samuel Davi Silva de Lima Chagas (22352935)
 - Tema da base: relação entre o orçamento de produção de filmes e sua recepção (bilheteria, nota do público e da crítica). Base `cinema_orcamento_recepcao` (TMDB + OMDb + Letterboxd).
 - Houve ampliação da base? Não.
 - Link do vídeo (não listado): *a definir*
+
 
 ## 2. Pergunta, persona e Big Idea
 
@@ -51,7 +53,6 @@
   - O modelo de faturamento subestima filmes acima de US$ 1 bilhão.
   - Os modelos não consideram franquia, elenco ou diretor.
 
-## 5. Contribuições individuais
 
 ## 5. Contribuições individuais
 
