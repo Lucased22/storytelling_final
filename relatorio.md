@@ -5,8 +5,7 @@
 - Membros: Karen Juliana Báez González (22551695), Lucas Eduardo Siqueira dos Santos (22251137), Luna Veiga Horta Braga (22551154), Samuel Davi Silva de Lima Chagas (22352935)
 - Tema da base: relação entre o orçamento de produção de filmes e sua recepção (bilheteria, nota do público e da crítica). Base `cinema_orcamento_recepcao` (TMDB + OMDb + Letterboxd).
 - Houve ampliação da base? Não.
-- Link do vídeo (não listado): https://youtu.be/a_KLmF0VQGI?si=FCT4VVkQRUBpqUH5
-
+- Link do vídeo (não listado): https://youtu.be/a_KLmF0VQGI
 
 ## 2. Pergunta, persona e Big Idea
 
